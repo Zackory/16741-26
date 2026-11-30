@@ -54,17 +54,17 @@ Modern Robotics: Mechanics, Planning, and Control, by Kevin M. Lynch and Frank C
 | **Week 7** <br> Wed, <br> Oct 7 | Manipulation in Clutter | **Deadline: Project Proposal** <br> [Mechanics of Robotic Manipulation, Chapter 4.3](https://direct.mit.edu/books/monograph/3869/chapter/162860/Kinematic-Manipulation) |
 | **Week 8** <br> Mon, <br> Oct 12 | No class; Fall break |   |
 | **Week 8** <br> Wed, <br> Oct 14 | No class; Fall break |   |
-| **Week 9** <br> Mon, <br> Oct 19 | Foundations of Statics |   |
-| **Week 9** <br> Wed, <br> Oct 21 | Polyhedral Convex Cones | **Deadline: Assignment 3** <br> **Assignment 4 released** |
-| **Week 10** <br> Mon, <br> Oct 26 | Friction |   |
-| **Week 10** <br> Wed, <br> Oct 28 | Planar Sliding |   |
-| **Week 11** <br> Mon, <br> Nov 2 | No class |   |
-| **Week 11** <br> Wed, <br> Nov 4 | Pushing | **Deadline: Assignment 4** <br> **Assignment 5 released** |
-| **Week 12** <br> Mon, <br> Nov 9 | Grasps, Fixtures, Closures |   |
-| **Week 12** <br> Wed, <br> Nov 11 | Force Control |   |
-| **Week 13** <br> Mon, <br> Nov 16 | Robot Learning for Manipulation and <br> How Mechanics Impacts Learning |   |
-| **Week 13** <br> Wed, <br> Nov 18 | Rigid Body Dynamics |  |
-| **Week 14** <br> Mon, <br> Nov 23 | Dynamics and Frictional Contact; Impact | **Deadline: Assignment 5** |
+| **Week 9** <br> Mon, <br> Oct 19 | Foundations of Statics | [Mechanics of Robotic Manipulation, Chapter 5](https://direct.mit.edu/books/monograph/3869/chapter/162861/Rigid-Body-Statics) <br> [Modern Robotics, Chapter 3.4](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 9** <br> Wed, <br> Oct 21 | Polyhedral Convex Cones | **Deadline: Assignment 3** <br> **Assignment 4 released** <br> [Mechanics of Robotic Manipulation, Chapter 5](https://direct.mit.edu/books/monograph/3869/chapter/162861/Rigid-Body-Statics) <br> [Modern Robotics, Chapter 12.2](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 10** <br> Mon, <br> Oct 26 | Friction | [Mechanics of Robotic Manipulation, Chapter 6](https://direct.mit.edu/books/monograph/3869/chapter/162862/Friction) <br> [Modern Robotics, Chapter 12.2.1](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 10** <br> Wed, <br> Oct 28 | Planar Sliding | [Mechanics of Robotic Manipulation, Chapter 6](https://direct.mit.edu/books/monograph/3869/chapter/162862/Friction) <br> [Modern Robotics, Chapter 12.2](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 11** <br> Mon, <br> Nov 2 | No class |  |
+| **Week 11** <br> Wed, <br> Nov 4 | Pushing | **Deadline: Assignment 4** <br> **Assignment 5 released** <br> [Mechanics of Robotic Manipulation, Chapter 7](https://direct.mit.edu/books/monograph/3869/chapter/162863/Quasistatic-Manipulation) |
+| **Week 12** <br> Mon, <br> Nov 9 | Grasps, Fixtures, Closures | [Mechanics of Robotic Manipulation, Chapter 7](https://direct.mit.edu/books/monograph/3869/chapter/162863/Quasistatic-Manipulation) <br> [Modern Robotics, Chapter 12.1 - 12.2](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 12** <br> Wed, <br> Nov 11 | Force Control | [Robotic Manipulation, Chapter 8](https://manipulation.csail.mit.edu/force.html) <br> [Modern Robotics, Chapters 11.5 - 11.6](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 13** <br> Mon, <br> Nov 16 | Robot Learning for Manipulation and <br> How Mechanics Impacts Learning |  |
+| **Week 13** <br> Wed, <br> Nov 18 | Rigid Body Dynamics | [Mechanics of Robotic Manipulation, Chapter 8](https://direct.mit.edu/books/monograph/3869/chapter/162864/Dynamics) <br> [Modern Robotics, Chapter 8](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) |
+| **Week 14** <br> Mon, <br> Nov 23 | Dynamics and Frictional Contact; Impact | **Deadline: Assignment 5** <br> [Mechanics of Robotic Manipulation, Chapters 8 - 9](https://direct.mit.edu/books/monograph/3869/chapter/162865/Impact) |
 | **Week 14** <br> Wed, <br> Nov 25 | No class; Thanksgiving break | **Deadline (Nov 28): Google Slides for <br> your project presentation** |
 | **Week 15** <br> Mon, <br> Nov 30 | Course Project Presentations |  |
 | **Week 15** <br> Wed, <br> Dec 2 | Course Project Presentations | **Deadline: Course project paper** |
